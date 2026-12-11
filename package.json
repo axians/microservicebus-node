@@ -21,7 +21,7 @@
     "msb-network": "0.7.0",
     "package-json": "2.4.0",
     "require-reload": "0.2.2",
-    "tar": "6.1.11",
+    "tar": "^8.0.2",
     "uuid": "8.3.0"
   },
   "description": "node.js node for microservicebus. Please visit https://microservicebus.com for more information.",
@@ -50,8 +50,11 @@
     "type": "git",
     "url": "https://github.com/axians/microservicebus-node"
   },
-  "version": "4.0.0",
+  "version": "4.0.1",
   "config": {
     "microservicebusCore": "microservicebus-core"
+  },
+  "overrides": {
+    "form-data": "^2.5.6"
   }
 }
